@@ -1,0 +1,1 @@
+screenshots/ — скриншоты (PNG).
